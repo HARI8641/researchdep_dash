@@ -1,0 +1,11 @@
+gspread
+google-auth
+pandas
+plotly 
+dash
+python-dotenv
+dash-auth
+openpyxl
+google-api-python-client
+polars
+pyarrow
